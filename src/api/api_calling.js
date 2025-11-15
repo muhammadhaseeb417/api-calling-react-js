@@ -1,7 +1,8 @@
 async function RandomUserApiCalling() {
-    reponse = await fetch("https://randomuser.me/api/", {
+    const reponse = await fetch("https://randomuser.me/api/", {
         method: "GET"
     })
-    console.log(reponse.json())
     return await reponse.json()
 }
+
+export default RandomUserApiCalling

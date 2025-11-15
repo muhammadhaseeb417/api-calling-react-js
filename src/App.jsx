@@ -1,10 +1,12 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { useEffect, useState } from 'react'
+import RandomUserApiCalling from './api/api_calling'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [userData, setUserData] = useState(null)
+
+  useEffect(() => {
+    RandomUserApiCalling().then((data) => console.log(data))
+  }, [])
 
   return (
     <>
